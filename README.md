@@ -40,3 +40,5 @@ the player must have actually played.
 ## Build and run
     g++ -std=c++17 -Iinclude src/*.cpp -o cricket
     ./cricket
+
+Stats source: ESPNcricinfo, ODI career stats (matches, runs, batting average, wickets), collected on 5 December 2026.
