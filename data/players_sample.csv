@@ -1,0 +1,21 @@
+id,name,country,role,batting_hand
+1,Babar Azam,Pakistan,Batter,Right
+2,Mohammad Rizwan,Pakistan,WK-Batter,Right
+3,Shaheen Afridi,Pakistan,Bowler,Left
+4,Shadab Khan,Pakistan,All-rounder,Right
+5,Naseem Shah,Pakistan,Bowler,Right
+6,Haris Rauf,Pakistan,Bowler,Right
+7,Fakhar Zaman,Pakistan,Batter,Left
+8,Imam-ul-Haq,Pakistan,Batter,Left
+9,Mohammad Nawaz,Pakistan,All-rounder,Left
+10,Iftikhar Ahmed,Pakistan,All-rounder,Right
+11,Virat Kohli,India,Batter,Right
+12,Rohit Sharma,India,Batter,Right
+13,Jasprit Bumrah,India,Bowler,Right
+14,KL Rahul,India,WK-Batter,Right
+15,Hardik Pandya,India,All-rounder,Right
+16,Ravindra Jadeja,India,All-rounder,Left
+17,Mohammed Siraj,India,Bowler,Right
+18,Suryakumar Yadav,India,Batter,Right
+19,Rishabh Pant,India,WK-Batter,Left
+20,Shubman Gill,India,Batter,Right
