@@ -1,0 +1,21 @@
+id,name,country,role,batting_hand,odi_matches,odi_runs,odi_bat_avg,odi_wickets
+1,Babar Azam,Pakistan,Batter,Right,148,6744,52.27,0
+2,Mohammad Rizwan,Pakistan,WK-Batter,Right,103,2979,40.80,0
+3,Shaheen Afridi,Pakistan,Bowler,Left,82,380,14.07,156
+4,Shadab Khan,Pakistan,All-rounder,Right,75,1070,30.57,87
+5,Naseem Shah,Pakistan,Bowler,Right,38,227,18.91,65
+6,Haris Rauf,Pakistan,Bowler,Right,64,120,7.05,114
+7,Fakhar Zaman,Pakistan,Batter,Left,97,4019,44.65,1
+8,Imam-ul-Haq,Pakistan,Batter,Left,75,3152,47.04,0
+9,Mohammad Nawaz,Pakistan,All-rounder,Left,44,538,21.52,49
+10,Iftikhar Ahmed,Pakistan,All-rounder,Right,28,614,38.37,16
+11,Virat Kohli,India,Batter,Right,322,15195,58.21,5
+12,Rohit Sharma,India,Batter,Right,296,12150,48.60,9
+13,Jasprit Bumrah,India,Bowler,Right,91,111,9.25,151
+14,KL Rahul,India,WK-Batter,Right,104,3570,51.73,0
+15,Hardik Pandya,India,All-rounder,Right,94,1904,32.82,91
+16,Ravindra Jadeja,India,All-rounder,Left,212,2905,32.27,234
+17,Mohammed Siraj,India,Bowler,Right,52,71,8.87,79
+18,Suryakumar Yadav,India,Batter,Right,37,773,25.76,0
+19,Rishabh Pant,India,WK-Batter,Left,31,871,33.50,0
+20,Shubman Gill,India,Batter,Right,73,3750,62.50,0

@@ -9,6 +9,10 @@ struct Record {
     std::string country;
     std::string role;        // Batter, Bowler, All-rounder, WK-Batter
     std::string battingHand; // Right or Left
+    int odiMatches;
+    int odiRuns;
+    double odiBatAvg;
+    int odiWickets;
 };
 
 #endif
